@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/
+chroma_db/
+.streamlit/secrets.toml
+
+# Source archive
+ragflow-main.zip
+
